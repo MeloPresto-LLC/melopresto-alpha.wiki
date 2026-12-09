@@ -6,7 +6,7 @@ An **interval** is the relationship between two notes; MeloPresto names each int
 
 > **Interval-shape invariance:** Each unique interval has a unique shape, between note-controlling buttons, independent of its starting note, within and across every octave, key, and tuning of the syntonic temperament — and therefore so does every unique sequence and combination of such intervals.
 
-Concretely: press any two buttons a major third apart, anywhere on the field, and the finger-shape between the two presses is the same. Move that same shape to a different pair of starting buttons and it still plays a major third, from a different pair of notes. This holds in every octave where the needed buttons exist, independent of key, and it holds before any discussion of tuning or Dynamic Tonality. The property follows from how MeloPresto defines an interval: not as a letter-counting distance, but as a vector in the (P8, M5) lattice (see The-lattice). Applying the same vector from any starting point gives, by construction, the same interval and the same shape. Interval-shape invariance is called transpositional invariance in the Milne, Sethares and Plamondon paper that first named the property; MeloPresto's own wording instead names what stays invariant.
+Concretely: the shape of a major third is the vector from one note-button's centre to the other's. Start that same vector from any note-button and it spans a major third. Interval-shape invariance is called transpositional invariance in Milne, Sethares and Plamondon's work.
 
 Watch: [One interval, one shape](https://melopresto.com/animatics/player/index.html?animation=2)
 
