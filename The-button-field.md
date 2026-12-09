@@ -20,8 +20,8 @@ Electronic transposition is used to set the pitch of the Reference Pitch, Re0. T
 
 Watch: [Syntonic note-space](https://melopresto.com/animatics/player/index.html?animation=1)
 
-Source: https://melopresto.com/papers/melopresto-research-program/#the-melopresto-setting ; https://melopresto.com/nomenclature/#7-the-button-field
+Source: https://melopresto.com/nomenclature/#7-the-button-field
 
-Checked against: e62f5adc74ca9d2e5acfd8dc6da68d35d6c17dc92a7502135b3fe6107ec6dfd0, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026
+Checked against: the published Nomenclature page, 9 Dec 2026
 
 See also: [[Interval-shape-invariance]], [[Fingering-invariance]], [[Tuning-invariance]], [[The-lattice]]
