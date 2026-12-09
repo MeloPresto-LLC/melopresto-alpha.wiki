@@ -12,7 +12,9 @@ Because the button-field's note-layout is isomorphic with the underlying syntoni
 
 Specifically, MeloPresto's note-lattice (the "note-layout" described in vector terms) is defined by the syntonic temperament's period (P8) and generator (M5), with the lattice origin at (0, 0), which is canonically Re0. Re1 sounds the note an octave higher than Re0, at (1, 0); Re-1 is ("sounds the note") an octave lower at (-1, 0). The note an M5 higher than Re0 is La0 at (0, 1); So-1 is a M5 lower than Re0 at (0, -1). Fi0, an M3 higher than Re0, is at (-2, 4); Te-1, an M3 lower than Re0, is at (2, -4). The shape of the rising M5 is thus the button-to-button vector (0, 1) from any starting note-button, and the shape of the falling M5 is thus the button-to-button vector (0, -1) from any starting note-button. Likewise, the shape of the rising M3 is the vector (-2, 4) from any starting note, and the shape of the falling M3 is the vector (2, -4) from any starting note. Likewise for each tonal interval, whether diatonic, chromatic, or beyond.
 
-Because each unique intervals has a unique shape, invariant within and across every octave, key, and tuning, so does every unique sequence and combination of such intervals.
+Each unique interval has a unique shape, between note-controlling buttons, independent of its starting note, within and across every octave, key, and tuning of the syntonic temperament — and therefore so does every unique sequence and combination of such intervals.
+
+MeloPresto's tonnetz and staff are aligned with this button-field, and hence with the underlying geometry of tonal music, making its deep structure tangible to the learner's fingers and eyes in addition to ears.
 
 Electronic transposition is used to set the pitch of the Reference Pitch, Re0. The pitches of all other notes are calculated from this pitch. Changing the pitch associated with Re0 transposes ("modulates") the button-field's key accordingly. Thus the MeloPresto button-field implements Moveable Do, with the White Notes representing the current diatonic scale in every key.
 
