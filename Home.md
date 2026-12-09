@@ -2,7 +2,7 @@
 
 One-line scope: orientation for GitHub coders using the MeloPresto™ Alpha, and an index of this wiki.
 
-Welcome to the MeloPresto™ Music System wiki. MeloPresto aims to do again what Guido d'Arezzo did a thousand years ago: radically accelerate music education Music System by smartening-up its user interface. MeloPresto is built around user-interface elements that embody the geometry of tonal music, and as such, it is an alternative to — not a proposed reform of — the West's conventional user interface for music education and music-making.
+Welcome to the MeloPresto™ Music System wiki. The free and open source MeloPresto™ Music Project aims to do again what Guido d'Arezzo did a thousand years ago: radically accelerate music education by smartening-up its User Interface (UI). MeloPresto's proposed UI combines well-known UI elements — tonic solfa, easy transposition, an isomorphic button-field, and a button-field-aligned tonnetz & staff — in a new way, exposing tonal music's deep structure in a coherent manner. MeloPresto is an alternative to — not a proposed reform of — the West's conventional user interface for music education and music-making.
 
 Start with [[What-is-MeloPresto]] if you are new here. This wiki holds short, single-topic pages, with references. For the Alpha itself — releases, installation, and bug reports — see the [melopresto-alpha repository](https://github.com/MeloPresto-LLC/melopresto-alpha), its [Releases](https://github.com/MeloPresto-LLC/melopresto-alpha/releases), and its [Issues](https://github.com/MeloPresto-LLC/melopresto-alpha/issues).
 
