@@ -1,0 +1,15 @@
+# Chord Names
+
+One-line scope: category-1 and category-2 chord names.
+
+MeloPresto names a chord in one of two categories. A **category-1** chord name has a tertian chord shape (a stack of thirds), written XxN: Xx is the shape root (the White Note whose own stack of diatonic thirds the shape uses), and N is how far up that stack to read — Do7, for instance, or So9. A **category-2** chord name has a stack of identical intervals instead, written m3ᴺ or M3ᴺ. MeloPresto's chord-naming paper states the single choice both categories rest on:
+
+> "MeloPresto chord names rest on one choice: movable Do with a La-based minor."
+
+That is quoted exactly from *The MeloPresto Chord-Naming System*. Because the seven solfa syllables name one invariant diatonic collection (the White Notes; see White-Notes) regardless of mode, a scale degree is just that note's place counted from whichever note is the current tonic — Do is degree 1 in Do-mode, degree 5 in Fa-mode — and the chord-shape names built on that degree system carry over unchanged across every mode and key. When a chord shape is started on a note other than its own shape root, that starting note is the **application base**, written before a colon: Re:So7 is So7's shape, rooted on Re instead of So. See Do-mode-and-the-seven-modes for how modes supply the "Xx" that chord names read from.
+
+Source: https://melopresto.com/papers/melopresto-chord-naming/#0-the-axiom-la-based-minor ; https://melopresto.com/nomenclature/
+
+Checked against: 639adde76e9f869fa31af3b0e2ce4a069d6584f5bd6b3c99487a90cd6a09f146, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026
+
+See also: [[Do-mode-and-the-seven-modes]], [[White-Notes]], [[The-tonnetz]], [[What-is-MeloPresto]]
