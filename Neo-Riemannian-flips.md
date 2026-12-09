@@ -4,7 +4,7 @@ One-line scope: the three flips between neighbouring triads on the embedded tonn
 
 **Neo-Riemannian flips** are three specific moves between neighbouring triads on the tonnetz (see The-tonnetz): each one reflects a triad's triangle across one of its three edges, swapping it for the triad that shares that edge. MeloPresto Theory states the general rule these three flips follow:
 
-> "The three Neo-Riemannian operations are reflections of a triadic triangle across one of its three edges."
+> "The three Neo-Riemannian operations are reflections of a triadic triangle across one of its three edges: …"
 
 That is quoted exactly from *MeloPresto Theory* §2.3.1. MeloPresto's tonnetz gives this idea three named flips, each changing exactly one note of the triad by a small interval and leaving the other two untouched: **P** (Parallel) reflects across the root–fifth edge, moving one note by an augmented unison (A1) — for example, a major triad to the minor triad on the same root; **L** (Leading-tone exchange) reflects across the third–fifth edge, moving one note by a minor second (m2); and **R** (Relative) reflects across the root–third edge, moving one note by a major second (M2). Because the tonnetz is already embedded in the button-field (see The-tonnetz), a flip is a short, concrete finger movement for a jammist, not only an abstract relationship between two chords on paper. Composing flips in sequence generates further, less immediate relationships between triads; MeloPresto describes the three flips themselves as flips, not by the wider theoretical tradition's own name for them.
 
