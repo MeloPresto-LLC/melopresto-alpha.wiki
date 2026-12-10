@@ -2,7 +2,7 @@
 
 One-line scope: modes as rotations of one scale, named for their tonic.
 
-A **mode** in MeloPresto is a rotation of a scale's cycle of intervals; the diatonic scale has seven modes, one starting on each White Note (see White-Notes). MeloPresto names each mode after its tonic — the solfa syllable the mode starts and ends on — in the form Xx-mode: Fa-mode (Lydian), Do-mode (Ionian), So-mode (Mixolydian), Re-mode (Dorian), La-mode (Aeolian), Mi-mode (Phrygian) and Ti-mode (Locrian). MeloPresto's paper on coherence explains the gain over the conventional Greek names:
+In MeloPresto, a Scale is a unique sequence of intervals that add up to an octave. A **Mode** of a scale is a rotation of a scale's cycle of intervals. he diatonic scale has seven modes, one starting on each White Note (see White-Notes). MeloPresto names each mode after its tonic — the solfa syllable the mode starts and ends on — in the form Xx-mode: Fa-mode (Lydian), Do-mode (Ionian), So-mode (Mixolydian), Re-mode (Dorian), La-mode (Aeolian), Mi-mode (Phrygian) and Ti-mode (Locrian). MeloPresto's paper on coherence explains the gain over the conventional Greek names:
 
 > "Which note is the tonic of Dorian? You have to memorize the association. The tonic of Re-mode? It's right there in the name."
 
