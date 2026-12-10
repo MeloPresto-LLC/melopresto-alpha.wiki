@@ -6,17 +6,7 @@ Welcome to the MeloPresto™ Music System wiki. The free and open source MeloPre
 
 Start with [[What-is-MeloPresto]] if you are new here. This wiki holds short, single-topic pages, with references. For the Alpha itself — releases, installation, and bug reports — see the [melopresto-alpha repository](https://github.com/MeloPresto-LLC/melopresto-alpha), its [Releases](https://github.com/MeloPresto-LLC/melopresto-alpha/releases), and its [Issues](https://github.com/MeloPresto-LLC/melopresto-alpha/issues).
 
-**Concepts:** The-button-field, Interval-shape-invariance, Fingering-invariance, Tuning-invariance, Solfa-names, The-lattice, Crescent-Clef.
-
-**Dynamic Tonality:** What-is-Dynamic-Tonality, Dynamic-Tonality-is-optional.
-
-**Toolchain and formats:** TiMS-to-MeloPresto-toolchain, Melo-MusicXML, Melo-MEI, Melo-SmuFL.
-
-**About this wiki:** Licence-and-reuse.
-
-The sidebar, visible on every page, lists the same pages in the same groups; use it to move between them.
-
-Found an error on a page? Open an Issue on melopresto-alpha, or write to jim@MeloPresto.com.
+Found an error on a page? Open an Issue on melopresto-alpha.
 
 Source: https://github.com/MeloPresto-LLC/melopresto-alpha
 
