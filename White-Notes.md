@@ -2,7 +2,7 @@
 
 One-line scope: the diatonic collection, and its Parallel Minor and Major Notes.
 
-In MeloPresto, a Scale is a unique sequence of intervals that add up to an octave. The Diatonic Scale is the single most important scale in Western music. From Do, its interval sequence is M2, M2, m2, M2, M2, M2, m2.
+In MeloPresto, a Scale is a unique sequence of intervals that add up to an octave. The Diatonic Scale is, from Do: M2, M2, m2, M2, M2, M2, m2.
 
 The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Diatonic Scale: Do, Re, Mi, Fa, So, La and Ti. These canonical White Note names are re-used to name:
 * The modes of the diatonic scale (Do-mode, So-mode, etc);
