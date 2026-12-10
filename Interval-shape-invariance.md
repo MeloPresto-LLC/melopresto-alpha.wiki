@@ -2,15 +2,28 @@
 
 One-line scope: why each interval has one shape wherever it starts on the button-field.
 
-An **interval** is the relationship between two notes; MeloPresto names each interval from its position in a grid of octaves (P8) and major fifths (M5): for example M3 (major third) or m2 (minor second). Interval-shape invariance is the first of MeloPresto's three invariances (the others are fingering invariance and tuning invariance):
+An **interval** in MeloPresto is, technically, a **vector** between two positions on the button-lattice. For example, the vector from Re0 to Re1 — one ascending octave — is (1, 0). Each such vector has a name in tonal music:
+* (1, 0) is the ascending perfect octave (P8);
+* (-1, 0) is the descending perfect octave (-P8);
+* (0, 1) is the ascending major fifth (M5); and
+* (0, -1) is the descending major fifth (-M5). Likewise,
+* (-2, 4) is the ascending major third (M3), while
+* (2, 4) is the descending major third (-M3).
 
-> **Interval-shape invariance:** Each unique interval has a unique shape, between note-controlling buttons, independent of its starting note, within and across every octave, key, and tuning of the syntonic temperament — and therefore so does every unique sequence and combination of such intervals.
+In 12-edo, many interval-pairs are enharmonic, meaning that they are equally-wide in cents (¢) when P8=1200 and M5=700:
+* A3 (−6, +11) & m4 (+1, −1) are both 500¢ wide, and 
+* M4 (−3, +6) & m5 (+4, −6) are both 600¢ wide.
 
-Concretely: the shape of a major third is the vector from one note-button's centre to the other's. Start that same vector from any note-button and it spans a major third. Interval-shape invariance is called transpositional invariance in Milne, Sethares and Plamondon's work.
+In MeloPresto, every musically interval is uniquely defined by its vector, and given a tonal note-name, whether it is enharmonic or not in this tuning or that tuning.
+
+An apprentice learns interval names, **not interval vectors** _per se_. However, the apprentice is shown and rapidly learns the invariant shape of each diatonic (and later chromatic) interval on the MeloPresto button-field.
+
+> **Interval-shape invariance:** Each unique interval has a unique shape between note-controlling buttons, independent of its starting note, within and across every octave, key, and tuning of the syntonic temperament — and therefore so does every unique sequence and combination of such intervals.
 
 Watch: [One interval, one shape](https://melopresto.com/animatics/player/index.html?animation=2)
 
-Source: MeloPresto's canonical definition of interval-shape invariance, 9 Dec 2026. Related: https://melopresto.com/nomenclature/#the-three-invariances-and-what-dynamic-tonality-adds
+Source: MeloPresto's canonical definition of interval-shape invariance, 9 Dec 2026. 
+Related: https://melopresto.com/nomenclature/#the-three-invariances-and-what-dynamic-tonality-adds
 
 Checked against: the published Nomenclature page, 9 Dec 2026
 
