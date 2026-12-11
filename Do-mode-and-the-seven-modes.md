@@ -6,7 +6,7 @@ In MeloPresto, a Scale is a unique sequence of intervals that add up to an octav
 
 > "Which note is the tonic of Dorian? You have to memorize the association. The tonic of Re-mode? It's right there in the name."
 
-That is quoted exactly from *What Makes a Music System Coherent?*. The seven modes run in one fixed brightness order, from Fa-mode (brightest) to Ti-mode (darkest), each step darker flattening one further scale degree; Do-mode corresponds to what TiMS calls "major," and La-mode to TiMS's "natural minor." MeloPresto writes each Greek mode name only in parentheses beside its MeloPresto name, as shown above, never as MeloPresto's own primary name. The same Xx-mode pattern extends to any scale, not only the diatonic one: "diatonic La-mode," for instance, or "harmonic minor Mi-mode."
+That is quoted exactly from *What Makes a Music System Coherent?*. The seven modes run in one fixed brightness order, from Fa-mode (brightest) to Ti-mode (darkest), each step darker flattening one further scale degree; Do-mode corresponds to what TiMS calls "major," and La-mode to TiMS's "natural minor." MeloPresto writes each Greek mode name only in parentheses beside its MeloPresto name, as shown above, never as MeloPresto's own primary name. The same Xx-mode pattern extends to any scale, not only the diatonic one: "diatonic La-mode," for instance, or "pentatonic Mi-mode."
 
 Source: https://melopresto.com/papers/coherence/#modes ; https://melopresto.com/nomenclature/
 
