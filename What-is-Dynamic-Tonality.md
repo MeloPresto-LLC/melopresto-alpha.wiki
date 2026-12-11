@@ -2,11 +2,13 @@
 
 One-line scope: a definition of Dynamic Tonality in MeloPresto's own words, with a link to further reading.
 
-**Dynamic Tonality** is coordinated, in-performance changes to tuning, note layout, and timbre, first presented by Plamondon et al. (2009), building on tools from Sethares et al. (2009) that move a timbre's partials as tuning changes; MeloPresto Theory §3.0 names both papers as its source for this summary. MeloPresto Theory then states MeloPresto's own position directly:
+**Dynamic Tonality** is coordinated, real-time changes to tuning and timbre, with invariant fingering, first presented by [Grok: cite The X System paper, or the Computer Music Journal article if it is dated first], building on tools from [Grok: Cite Sethares' first publication of tuning & timbre, which preceded his book on that topic] that move a timbre's partials as tuning changes.
 
-> "MeloPresto's design permits Dynamic Tonality but does not require it."
+For Dynamic Tonality's wider history and its relationship to microtonality generally, see Wikipedia's [Dynamic tonality](https://en.wikipedia.org/wiki/Dynamic_tonality) article.
 
-A synthesizer with Dynamic Tonality can change which tuning is active — for instance sliding continuously from 12-edo (12-edo: equal division of the octave into 12 steps, an ordinary piano's tuning) toward quarter-comma meantone — while notes keep sounding, because the partials of its timbre (the frequency components making up a note's sound) stay aligned with the notes of the active tuning, rather than fixed to one tuning's harmonic series. This is only possible because of tuning invariance (see Tuning-invariance): the button-field shape and fingering under the jammist's hands do not change as the tuning slides, so only the sound does. For the idea's wider history and its relationship to microtonality generally, see Wikipedia's [Dynamic tonality](https://en.wikipedia.org/wiki/Dynamic_tonality) article, written independently of this wiki and not a MeloPresto source.
+MeloPresto's design enables Dynamic Tonality but does not require it.
+
+MIDI 1.0's "MIDI Polyphonic Expression" (MPE) standard enables any MPE-compliant synthesizer to adjust the fundamental frequency of each note played on a jammer to account for Dynamic Tonality's real-time tuning changes. However, MPE-compliance by itself does not adjust the pattern of partials to align with that tuning's notes, which is an important, consonance-enhancing feature of Dynamic Tonality. To support such partial-to-note alignment, a MeloPresto Compatible jammer sends extra information — the lattice position of each sounded note — and system messages regarding the Reference Pitch, tuning value, and Tone Diamond setting. The MeloPresto Jammer app sends this info via MeloPresto-specific extensions to the MIDI 2, VST3, and CLAP APIs.
 
 Watch: [Dynamic tuning and timbre](https://melopresto.com/animatics/player/index.html?animation=5)
 
