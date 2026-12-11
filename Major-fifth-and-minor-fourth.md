@@ -19,4 +19,8 @@ Major and minor names for fourths and fifths were used across Europe for centuri
 
 For the supporting sources and the textbook debate, see [*When Fourths and Fifths Were Major and Minor*](https://melopresto.com/papers/when-fourths-and-fifths-were-major-and-minor/#where-the-consistent-names-were-used).
 
+![Four White Note intervals and their MeloPresto and TiMS names](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/fourths-and-fifths.svg)
+
+*The diagram repeats the four examples from the table above.*
+
 See also: [[The-lattice]], [[Interval-shape-invariance]], [[The-syntonic-temperament]]

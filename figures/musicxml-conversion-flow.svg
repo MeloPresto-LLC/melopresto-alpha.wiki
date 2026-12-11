@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.00 0.00 850.00 184.00" width="850" height="184" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="850.00" height="184.00" rx="14" fill="#fbf8f1"/>
+<rect x="16" y="50" width="176" height="58" rx="8" fill="#eee6d8" stroke="#c5ad96"/><text x="28" y="73" font-weight="700" font-size="16" fill="#372727">MusicXML</text><text x="28" y="93" font-size="13" fill="#5c4851">Conventional score</text>
+<rect x="266" y="50" width="244" height="58" rx="8" fill="#eee6d8" stroke="#c5ad96"/><text x="278" y="73" font-weight="700" font-size="16" fill="#372727">MeloPresto converter</text><text x="278" y="93" font-size="13" fill="#5c4851">Command-line tool</text>
+<rect x="584" y="24" width="248" height="58" rx="8" fill="#eee6d8" stroke="#c5ad96"/><text x="596" y="47" font-weight="700" font-size="16" fill="#372727">Melo-MusicXML</text><text x="596" y="67" font-size="13" fill="#5c4851">Enriched score</text>
+<rect x="584" y="94" width="248" height="58" rx="8" fill="#eee6d8" stroke="#c5ad96"/><text x="596" y="117" font-weight="700" font-size="16" fill="#372727">Analysis JSON</text><text x="596" y="137" font-size="13" fill="#5c4851">Local decision report</text>
+<line x1="198" y1="79" x2="252" y2="79" stroke="#825744" stroke-width="3"/><path d="M257 79l-10 -5v10z" fill="#825744"/>
+<line x1="517" y1="79" x2="569" y2="53" stroke="#825744" stroke-width="3"/><path d="M574 53l-10 -5v10z" fill="#825744"/>
+<line x1="517" y1="79" x2="569" y2="123" stroke="#825744" stroke-width="3"/><path d="M574 123l-10 -5v10z" fill="#825744"/>
+<text x="16" y="169" fill="#5c4851" font-size="13">Melo-MEI and Melo-SmuFL are separate format and notation resources.</text></svg>

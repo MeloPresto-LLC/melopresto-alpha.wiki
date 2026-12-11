@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.00 0.00 850.00 485.00" width="850" height="485" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="850.00" height="485.00" rx="14" fill="#fbf8f1"/>
+<text x="25" y="31" font-size="19" font-weight="700" fill="#372727">One interval shape, wherever it starts</text>
+<rect x="125.0" y="100.8" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="141.0" y="114.8" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Re<tspan baseline-shift="sub" font-size="9">1</tspan></text>
+<rect x="148.4" y="130.9" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="164.4" y="144.9" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">La<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<rect x="218.4" y="161.0" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="234.4" y="175.0" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Fi<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<rect x="125.0" y="161.0" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="141.0" y="175.0" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Re<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<line x1="141.0" y1="163.0" x2="141.0" y2="131.8" stroke="#2456c0" stroke-width="3"/>
+<polygon points="141.0,126.8 145.0,136.8 137.0,136.8" fill="#2456c0"/>
+<text x="128.0" y="145.5" text-anchor="middle" dominant-baseline="central" fill="#2456c0" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">P8</text>
+<line x1="148.4" y1="165.5" x2="153.9" y2="158.3" stroke="#c62a26" stroke-width="3"/>
+<polygon points="157.0,154.4 154.0,164.7 147.7,159.8" fill="#c62a26"/>
+<text x="161.1" y="167.0" text-anchor="middle" dominant-baseline="central" fill="#c62a26" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">M5</text>
+<line x1="153.0" y1="175.0" x2="217.4" y2="175.0" stroke="#825414" stroke-width="3"/>
+<polygon points="222.4,175.0 212.4,179.0 212.4,171.0" fill="#825414"/>
+<text x="186.8" y="186.0" text-anchor="middle" dominant-baseline="central" fill="#825414" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">M3</text>
+<text x="91" y="218" text-anchor="start" font-size="14" fill="#372727">Start on Re₀</text>
+<rect x="529.0" y="100.8" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="545.0" y="114.8" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Do<tspan baseline-shift="sub" font-size="9">1</tspan></text>
+<rect x="622.4" y="161.0" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="638.4" y="175.0" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Mi<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<rect x="529.0" y="161.0" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="545.0" y="175.0" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">Do<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<rect x="552.4" y="130.9" width="32" height="28" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="568.4" y="144.9" dominant-baseline="central" text-anchor="middle" font-size="13" font-weight="600" fill="#372727">So<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+<line x1="545.0" y1="163.0" x2="545.0" y2="131.8" stroke="#2456c0" stroke-width="3"/>
+<polygon points="545.0,126.8 549.0,136.8 541.0,136.8" fill="#2456c0"/>
+<text x="532.0" y="145.5" text-anchor="middle" dominant-baseline="central" fill="#2456c0" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">P8</text>
+<line x1="552.4" y1="165.5" x2="557.9" y2="158.3" stroke="#c62a26" stroke-width="3"/>
+<polygon points="561.0,154.4 558.0,164.7 551.7,159.8" fill="#c62a26"/>
+<text x="565.1" y="167.0" text-anchor="middle" dominant-baseline="central" fill="#c62a26" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">M5</text>
+<line x1="557.0" y1="175.0" x2="621.4" y2="175.0" stroke="#825414" stroke-width="3"/>
+<polygon points="626.4,175.0 616.4,179.0 616.4,171.0" fill="#825414"/>
+<text x="590.8" y="186.0" text-anchor="middle" dominant-baseline="central" fill="#825414" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">M3</text>
+<text x="495" y="218" text-anchor="start" font-size="14" fill="#372727">Start on Do₀</text>
+<line x1="25" x2="825" y1="248" y2="248" stroke="#d3c5b5"/><text x="25" y="280" font-size="18" font-weight="700" fill="#372727">Same pitch distance in 12-edo, different intervals</text>
+<line x1="296.9" y1="370.4" x2="594.0" y2="405.2" stroke="#794180" stroke-width="3"/>
+<polygon points="599.0,405.8 588.6,408.6 589.5,400.7" fill="#794180"/>
+<text x="443.4" y="398.7" text-anchor="middle" dominant-baseline="central" fill="#794180" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">A3</text>
+<circle cx="610.8783854871825" cy="407.216647025315" r="4" fill="#794180"/><text x="618.8783854871825" y="400.216647025315" fill="#794180" font-size="14" font-weight="700">Fy₀ · A3 · 500¢</text>
+<line x1="277.6" y1="359.5" x2="265.8" y2="344.2" stroke="#21823f" stroke-width="3"/>
+<polygon points="262.7,340.3 272.0,345.7 265.7,350.6" fill="#21823f"/>
+<text x="279.2" y="343.5" text-anchor="middle" dominant-baseline="central" fill="#21823f" stroke="#fbf8f1" stroke-width="3" paint-order="stroke" font-size="14" font-weight="700">m4</text>
+<circle cx="255.3746922284379" cy="330.783352974685" r="4" fill="#21823f"/><text x="263.3746922284379" y="323.783352974685" fill="#21823f" font-size="14" font-weight="700">So₀ · m4 · 500¢</text>
+<circle cx="285.0" cy="369.0" r="4" fill="#372727"/><text x="273.0" y="357.0" fill="#372727" text-anchor="end" font-size="13">Re₀</text>
+<text x="25" y="455" fill="#5c4851" font-size="13">Positions follow the button-field. The diagrams omit unrelated notes.</text></svg>

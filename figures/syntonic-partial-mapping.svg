@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.00 0.00 820.00 165.00" width="820" height="165" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="820.00" height="165.00" rx="14" fill="#fbf8f1"/>
+<rect x="18" y="15" width="250" height="131" rx="9" fill="#eee6d8" stroke="#c5ad96"/>
+<text x="33" y="45" fill="#372727" font-size="18" font-weight="700">Partial 2</text>
+<text x="33" y="69" fill="#372727" font-size="15" >Within one octave: 2:1</text>
+<text x="33" y="93" fill="#372727" font-size="15" >Perfect octave (P8)</text>
+<text x="33" y="117" fill="#372727" font-size="15" >Lattice vector: (1, 0)</text>
+<rect x="284" y="15" width="250" height="131" rx="9" fill="#eee6d8" stroke="#c5ad96"/>
+<text x="299" y="45" fill="#372727" font-size="18" font-weight="700">Partial 3</text>
+<text x="299" y="69" fill="#372727" font-size="15" >Within one octave: 3:2</text>
+<text x="299" y="93" fill="#372727" font-size="15" >Major fifth (M5)</text>
+<text x="299" y="117" fill="#372727" font-size="15" >Lattice vector: (0, 1)</text>
+<rect x="550" y="15" width="250" height="131" rx="9" fill="#eee6d8" stroke="#c5ad96"/>
+<text x="565" y="45" fill="#372727" font-size="18" font-weight="700">Partial 5</text>
+<text x="565" y="69" fill="#372727" font-size="15" >Within one octave: 5:4</text>
+<text x="565" y="93" fill="#372727" font-size="15" >Major third (M3)</text>
+<text x="565" y="117" fill="#372727" font-size="15" >Lattice vector: (−2, 4)</text>
+</svg>
