@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.00 0.00 760.00 215.00" width="760" height="215" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="760.00" height="215.00" rx="14" fill="#fbf8f1"/>
+<text x="24" y="28" font-size="18" font-weight="700" fill="#352829">Three positions on the stack of fifths</text>
+<path d="M15.0 58V51H400.0V58" fill="none" stroke="#825744" stroke-width="2.5"/>
+<text x="207.5" y="73" text-anchor="middle" font-size="15" fill="#825744" font-weight="700">Parallel Minor Notes</text>
+<path d="M187.5 103V96H572.5V103" fill="none" stroke="#2e5272" stroke-width="2.5"/>
+<text x="380.0" y="118" text-anchor="middle" font-size="15" fill="#2e5272" font-weight="700">White Notes</text>
+<path d="M360.0 148V141H745.0V148" fill="none" stroke="#526e4b" stroke-width="2.5"/>
+<text x="552.5" y="163" text-anchor="middle" font-size="15" fill="#526e4b" font-weight="700">Parallel Major Notes</text>
+<text x="35.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Le</text>
+<text x="92.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Me</text>
+<text x="150.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Te</text>
+<text x="207.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Fa</text>
+<text x="265.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Do</text>
+<text x="322.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">So</text>
+<text x="380.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Re</text>
+<text x="437.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">La</text>
+<text x="495.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Mi</text>
+<text x="552.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Ti</text>
+<text x="610.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Fi</text>
+<text x="667.5" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Di</text>
+<text x="725.0" y="183" fill="#352829" font-size="17" font-weight="700" text-anchor="middle">Si</text>
+<text x="35" y="202" fill="#594248" font-size="12">Flatward</text><text x="725" y="202" text-anchor="end" fill="#594248" font-size="12">Sharpward</text></svg>

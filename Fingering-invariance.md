@@ -14,6 +14,10 @@ One could do the same on the piano, by teaching only in C, notating only in C, b
 
 The advantages of fingering invariance are not subtle. It enables the notes of MeloPresto's button-field, staff, and tonnetz to be named using "Moveable Do" tonic solfa, so that each name indicates a unique position within the diatonic scale's intra-octave cycle of intervals, and are the same in every key. This allows the modes of the diatonic scale to be the same in every key, too: Do-mode, Re-mode, Mi-mode, etc. This, in turn, allows chords to be named after each diatonic mode's stack of thirds: XxN, where Xx is the solfa syllable and N is the highest tertian degree of the chord. Likewise, the buttons sounded to play the So7 chord — the diatonic scale's only natural diminished seventh chord — in its natural position are always the same: So-Ti-Re-Fa. Students will come to learn that shape quickly, because electronic transposition causes them to play it very often. They'll learn it so well, that it will be easy for the, to apply that same S7 chord shape to Re in the chord Re:So7 — the V7 of V, the dominant of the dominant in Do-mode. All of these benefits flow directly from MeloPresto's Fingering Invariance.
 
+![The same four button positions in So7, with Re₀ sounding C4 on the left and F4 on the right](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/same-shape-two-reference-pitches.svg)
+
+*The So7 fingering stays in the same place when the Reference Pitch changes. The pitch names beneath each field show what sounds.*
+
 Source: https://melopresto.com/nomenclature/#the-three-invariances-and-what-dynamic-tonality-adds ; https://melopresto.com/nomenclature/#2-solfa-movable-do
 
 Checked against: the published Nomenclature page, 9 Dec 2026

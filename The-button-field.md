@@ -20,6 +20,10 @@ Electronic transposition is used to set the pitch of the Reference Pitch, Re0. T
 
 Watch: [Syntonic note-space](https://melopresto.com/animatics/player/index.html?animation=1)
 
+![Four interval directions from Re₀ on the button-field](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/button-field-intervals.svg)
+
+*From Re₀, a major second (M2) goes along the row, a major fifth (M5) goes up and right, a minor fourth (m4) goes up and left, and an octave (P8) goes two rows straight up.*
+
 Source: https://melopresto.com/nomenclature/#7-the-button-field
 
 Checked against: the published Nomenclature page, 9 Dec 2026

@@ -48,17 +48,6 @@
 - [[MeloPresto-Synth-and-MeloSinger]]
 - [[Melopreset-files]]
 
-## Research and method
-
-- [[Research-Program]]
-- [[Dynamic-Tonality-reading-list]]
-- [[Three-scales-three-rules]]
-- [[Jazz-scales-mapped]]
-- [[Do-mode-ization-of-minor]]
-- [[The-Blue-Axis]]
-- [[Hard-lessons-summary]]
-- [[Broken-Brass-summary]]
-
 ## Animatics
 
 - [[Animatics-index]]

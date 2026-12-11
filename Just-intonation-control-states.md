@@ -8,6 +8,10 @@ MeloPresto's **just-intonation control-states** let a jammist move a thumb-stick
 
 That is quoted exactly from *Just Intonation in MeloPresto*. Because every interval keeps the same shape wherever it is played (see Interval-shape-invariance), the same thumb-stick direction works for a given chord shape anywhere on the button-field, so a jammist does not need a different gesture in a different key. MeloJISynth, the synthesizer this feature targets, uses harmonic timbres: partials that sound at whole-number multiples of the fundamental frequency, so a pure chord's partials can coincide exactly. Eight such control-states, each a specific just-intonation target, cover the chords the paper examines; see Melopreset-files for how a jammer's settings, including tuning, are saved.
 
+![Eight thumb-stick directions for choosing a just-intonation control state](https://www.melopresto.com/papers/just-intonation-in-melopresto/figures/fig04_thumb_stick.png)
+
+*Thumb-stick directions correspond to the eight control states.*
+
 Source: https://melopresto.com/papers/just-intonation-in-melopresto/#1-the-goal
 
 Checked against: f3c37830bb85ed595a89e67785cf0bc8382ae0990b7090ccf023424fafa43363, 9 Dec 2026

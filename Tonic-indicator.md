@@ -8,6 +8,10 @@ The indicator is an outline, not a filled shape, so the scale dot underneath sta
 
 Changing the mode moves the tonic indicator to a different scale dot — the dot for the new tonic — without moving any note, scale dot, or staff line; see Fingering-invariance and White-Notes for why nothing else needs to move. MeloPresto Score generates every tonic indicator directly from the active mode; it is never hand-drawn or hand-placed.
 
+![Diatonic staves with the tonic diamond placed on different scale dots](https://www.melopresto.com/papers/theory/figures/fig06_collections.png)
+
+*Compare the two White Notes staves to see how the same scale-dot collection can have a different tonic. These staves use the Wide Crescent Clef.*
+
 Source: https://melopresto.com/nomenclature/
 
 Checked against: the published Nomenclature page, 9 Dec 2026

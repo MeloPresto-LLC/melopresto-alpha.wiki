@@ -21,6 +21,14 @@ The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Dia
 
 Translating the same Re0-centered seven-interval cycle three fifths flatward from Re0 gives the **Diatonic Parallel Minor Notes** ({Le, Te, Do, Re, Me, Fa, So}). Translating it three fifths sharpward from Re0 gives the **Diatonic Parallel Major Notes** ({Re, La, Mi, Ti, Fi, Di, Si}). These are not new scales, "altered" interval stacks, tunings, or borrowed keys: all three collections are exactly the same diatonic cycle, placed at three different positions along the same stack of fifths (the lattice axis of major fifths, M5; see The-lattice). A MeloPresto Staff shows which collection is active through its scale dots and its tonic indicator, which marks the current tonic; see Crescent-Clef.
 
+![Scale-dot placements for White Notes, Parallel Minor Notes and Parallel Major Notes](https://www.melopresto.com/papers/theory/figures/fig06_collections.png)
+
+*The scale dots show which collection is active; the tonic indicator shows which note is the tonic. These staves use the Wide Crescent Clef.*
+
+![Thirteen note names on the stack of fifths with brackets for the White Notes and both Parallel collections](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/stack-of-fifths-collections.svg)
+
+*All three collections occupy seven consecutive positions on the same stack of fifths.*
+
 Source: https://melopresto.com/nomenclature/
 
 See also: [[The-lattice]], [[Solfa-names]], [[Do-mode-and-the-seven-modes]], [[Crescent-Clef]]

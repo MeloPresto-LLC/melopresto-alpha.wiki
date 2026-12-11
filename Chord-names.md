@@ -10,6 +10,18 @@ A **category-2** chord name has a stack of identical intervals instead, written 
 
 That is quoted exactly from *The MeloPresto Chord-Naming System*. Because the seven solfa syllables name one invariant diatonic collection (the White Notes; see White-Notes) regardless of mode, a scale degree is just that note's place counted from whichever note is the current tonic — Do is degree 1 in Do-mode, but degree 5 in Fa-mode — and the chord-shape names built on that degree system carry over unchanged across every octave, mode, key, and tuning of the syntonic temperament. When a chord shape is started on a note other than its own shape root, that starting note is the **application base**, for example Re:So7 is So7's chord-shape, rooted on Re instead of So. See Do-mode-and-the-seven-modes for how modes supply the "Xx" that chord names read from. The chord-name tells the improvisers not only which chord-shapes to play over which root, but which mode to use when improvising over that chord-root, which also defines the guide tones and avoid notes.
 
+![MeloPresto seventh-chord stacks from Do7 through Ti7](https://www.melopresto.com/papers/melopresto-chord-naming/figures/fig07_seventh_stacks.png)
+
+*The seven diatonic seventh-chord stacks with the Wide Crescent Clef.*
+
+![So7 and the same chord shape applied to Re, with further bass and extension examples](https://www.melopresto.com/papers/melopresto-chord-naming/figures/fig09_transplant_bass_tail.png)
+
+*Read `Re:So7` as the So7 shape applied to Re. Wide Crescent Clef.*
+
+![Chord reduction in F showing Do5, Fa:Re7, Te:So9, Le:Fa5 and Te:So5](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/narrow-clef-chord-example.png)
+
+*A modal-interchange example on the Narrow Crescent Clef. In `Te:So9`, Te is the application base and So9 names the shape. The underlying diatonic So-mode is applied to Te.*
+
 Source: https://melopresto.com/papers/melopresto-chord-naming/#0-the-axiom-la-based-minor ; https://melopresto.com/nomenclature/
 
 Checked against: 639adde76e9f869fa31af3b0e2ce4a069d6584f5bd6b3c99487a90cd6a09f146, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026

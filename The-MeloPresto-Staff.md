@@ -29,6 +29,10 @@ Otherwise, the MeloPresto staff uses all of the same features of TiMS — whole
 
 The end result is that MeloPresto notates "which buttons to push, when" to sound each note on a MeloPresto Compatible button-field, but also notates the _music theory_ behind each note. Music notated in MeloPresto embodies a theoretical analysis of that music.
 
+![Narrow Crescent Clef, solfa labels with octave subscripts, scale dots, the tonic indicator and shape-coded noteheads](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/narrow-clef-chord-example.png)
+
+*Read the staff from left to right: tonic solfa labels name the rows; the Narrow Crescent Clef points its two horns at Do; scale dots mark collection members; the diamond outline marks the tonic; shapes distinguish the noteheads. The chord symbols appear above the staff.*
+
 Source: https://melopresto.com/nomenclature/
 
 Checked against: the published Nomenclature page, 9 Dec 2026

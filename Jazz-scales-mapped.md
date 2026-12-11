@@ -8,6 +8,10 @@ One-line scope: how many jazz scales three scales and three rules explain.
 
 That is quoted exactly from *Jazz Scales Mapped*. A worked example from the paper: start with diatonic La-mode, replace So with Si and Fa with Fi, and the result is the scale TiMS calls "melodic minor"; play the same notes from Re to Re and it is "Lydian dominant"; from Si to Si, one spelling of "the altered scale." The paper counts a match only when note spellings agree exactly: two notes that sound alike in 12-edo can still be different notes, in different places on MeloPresto's button-field, if their spellings differ (see The-lattice for why spelling carries structural information MeloPresto does not discard). Seven of the sixty-seven jazz scale names examined remain unexplained by three scales and three rules alone.
 
+![Nested pentatonic, diatonic and chromatic collections on the button-field](https://www.melopresto.com/papers/theory/figures/fig5_nested_scales.png)
+
+*The diagram shows how several scale collections fit together on the same button-field.*
+
 Source: https://melopresto.com/papers/jazz-scales-mapped/#1-result
 
 Checked against: 0dc96320ccf6f2bb19428673d9b11bed286a486871cbef270f6fbf9834671717, 9 Dec 2026

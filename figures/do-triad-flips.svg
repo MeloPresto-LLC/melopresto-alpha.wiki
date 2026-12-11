@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="752.65 751.96 425.00 237.93" width="425" height="238" font-family="Helvetica, Arial, sans-serif">
+<rect x="752.65" y="751.96" width="425.00" height="237.93" rx="14" fill="#fbf8f1"/>
+<polygon points="930.3,839.9 1069.7,839.9 965.1,795.0" fill="#f2ce87"/>
+<polygon points="930.3,839.9 825.7,795.0 965.1,795.0" fill="#dce6f3"/>
+<polygon points="1069.7,839.9 965.1,795.0 1104.6,795.0" fill="#dce6f3"/>
+<polygon points="1034.9,884.9 930.3,839.9 1069.7,839.9" fill="#dce6f3"/>
+<line x1="1034.8533032606613" y1="884.882283618759" x2="1069.7066065213226" y2="839.921522412506" stroke="#c62a26" stroke-width="2.5"/>
+<line x1="1034.8533032606613" y1="884.882283618759" x2="930.2933934786776" y2="839.921522412506" stroke="#21823f" stroke-width="2.5"/>
+<line x1="930.2933934786776" y1="839.921522412506" x2="965.1466967393387" y2="794.960761206253" stroke="#c62a26" stroke-width="2.5"/>
+<line x1="930.2933934786776" y1="839.921522412506" x2="1069.7066065213226" y2="839.921522412506" stroke="#2456c0" stroke-width="2.5"/>
+<line x1="930.2933934786776" y1="839.921522412506" x2="825.7334836966938" y2="794.960761206253" stroke="#21823f" stroke-width="2.5"/>
+<line x1="1069.7066065213226" y1="839.921522412506" x2="1104.5599097819836" y2="794.960761206253" stroke="#c62a26" stroke-width="2.5"/>
+<line x1="1069.7066065213226" y1="839.921522412506" x2="965.1466967393387" y2="794.960761206253" stroke="#21823f" stroke-width="2.5"/>
+<line x1="825.7334836966938" y1="794.960761206253" x2="965.1466967393387" y2="794.960761206253" stroke="#2456c0" stroke-width="2.5"/>
+<line x1="965.1466967393387" y1="794.960761206253" x2="1104.5599097819836" y2="794.960761206253" stroke="#2456c0" stroke-width="2.5"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(1034.85 884.88) scale(0.072000)" fill="#F6EFE2" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(930.29 839.92) scale(0.072000)" fill="#F6EFE2" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(1069.71 839.92) scale(0.072000)" fill="#F6EFE2" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(825.73 794.96) scale(0.072000)" fill="#4A2220" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(965.15 794.96) scale(0.072000)" fill="#F6EFE2" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<path d="M 181.4466 -226.2236 A 290.0000 290.0000 0 0 1 181.4466 226.2236 L 54.3214 328.1867 A 86.8200 86.8200 0 0 1 -54.3214 328.1867 L -181.4466 226.2236 A 290.0000 290.0000 0 0 1 -181.4466 -226.2236 L -54.3214 -328.1867 A 86.8200 86.8200 0 0 1 54.3214 -328.1867 L 181.4466 -226.2236 Z" transform="translate(1104.56 794.96) scale(0.072000)" fill="#F6EFE2" stroke="#4A2220" stroke-opacity="0.55" stroke-width="12.50"/>
+<text x="1031.40" y="884.88" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#4A2220">La</text><text x="1038.99" y="888.79" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#4A2220">−2</text>
+<text x="1066.26" y="839.92" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#4A2220">Mi</text><text x="1073.85" y="843.83" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#4A2220">−1</text>
+<text x="1101.11" y="794.96" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#4A2220">Ti</text><text x="1108.70" y="798.87" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#4A2220">−1</text>
+<text x="926.84" y="839.92" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#4A2220">Do</text><text x="934.43" y="843.83" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#4A2220">−1</text>
+<text x="961.70" y="794.96" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#4A2220">So</text><text x="969.29" y="798.87" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#4A2220">−1</text>
+<text x="822.28" y="794.96" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#F6EFE2">Me</text><text x="829.87" y="798.87" text-anchor="start" dominant-baseline="central" font-size="7.82" font-weight="600" fill="#F6EFE2">−1</text>
+<line x1="969.6776261632248" y1="821.4876103179422" x2="930.6796641146744" y2="814.300843026138" stroke="#c62a26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="925.7624640547916,813.3946733008167 935.3383599428375,811.0920187584887 933.8884883823237,818.9595388543013" fill="#c62a26"/>
+<text x="949.5323845596507" y="807.606741689614" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#c62a26" font-size="12" font-weight="bold">P</text>
+<line x1="1001.7426651630332" y1="821.4876103179422" x2="1028.2691759138947" y2="814.64377054422" stroke="#21823f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="1033.1106380976282,813.3946733008167 1025.3952839616302,819.5162180859295 1023.3967283721851,811.7698785919558" fill="#21823f"/>
+<text x="1019.9248461171372" y="827.1240661768467" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#21823f" font-size="12" font-weight="bold">L</text>
+<line x1="993.726405413081" y1="831.8285853953804" x2="1003.2102578227148" y2="844.0627550038079" stroke="#2456c0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="1006.2735945869191,848.0144594296315 997.5982248706924,843.3520608745125 1003.9209519520101,838.4507220517855" fill="#2456c0"/>
+<text x="992.0965911483528" y="846.0481959409146" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#2456c0" font-size="12" font-weight="bold">R</text>
+<text x="988.3822322464463" y="824.9346020104216" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#251b28" font-size="13" font-weight="bold">Do5</text>
+<text x="907.0578579715701" y="809.9476816083373" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#251b28" font-size="13" font-weight="bold">Do:La5</text>
+<text x="1046.471071014215" y="809.9476816083373" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#251b28" font-size="13" font-weight="bold">Mi5</text>
+<text x="1011.6177677535538" y="854.9084428145903" dominant-baseline="central" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" fill="#251b28" font-size="13" font-weight="bold">La5</text>
+<line x1="774.6466967393387" y1="950.8864478662821" x2="791.6466967393387" y2="950.8864478662821" stroke="#c62a26" stroke-width="3.5"/>
+<text x="799.6466967393387" y="950.8864478662821" dominant-baseline="central" fill="#c62a26" font-size="12" font-weight="bold">P · Parallel</text>
+<line x1="914.6466967393387" y1="950.8864478662821" x2="931.6466967393387" y2="950.8864478662821" stroke="#21823f" stroke-width="3.5"/>
+<text x="939.6466967393387" y="950.8864478662821" dominant-baseline="central" fill="#21823f" font-size="12" font-weight="bold">L · Leading-tone</text>
+<line x1="1054.6466967393387" y1="950.8864478662821" x2="1071.6466967393387" y2="950.8864478662821" stroke="#2456c0" stroke-width="3.5"/>
+<text x="1079.6466967393387" y="950.8864478662821" dominant-baseline="central" fill="#2456c0" font-size="12" font-weight="bold">R · Relative</text>
+</svg>

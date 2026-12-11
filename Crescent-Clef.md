@@ -8,17 +8,21 @@ The **Crescent Clef** is the clef symbol of the MeloPresto Staff (MeloPresto's c
 
 That is quoted exactly from the published Nomenclature page. The Crescent Clef has two variants, distinguished by their horizontal width; "Wide Crescent Clef" is prettier but takes up a lot of horizontal space, whereas the "Narrow Crescent Clef" is uglier but takes up much less horizontal space.
 
-### Narrow Clef
+### Narrow Crescent Clef
 
 The Narrow Clef is the Alpha default: it is the variant MeloPresto Score draws unless a user chooses otherwise. "Alpha default" describes what the Alpha ships with today — the choice after the Alpha is still open; see below.
 
-### Wide Clef
+### Wide Crescent Clef
 
-The Wide Clef is the variant shown in MeloPresto's existing animatics and paper figures, none of which needed to change for this Alpha. A figure or animation using the Wide Clef is still correct; its caption names which variant it shows.
+The Wide Clef appears in existing MeloPresto animatics and paper figures. The paper examples include both clefs.
 
 ### Which variant will follow the Alpha?
 
 That question is open, and the Alpha is how MeloPresto plans to answer it, by watching how jammists and readers respond to each variant in practice. Until then, the Narrow Clef is simply the Alpha default. If you have a view on the Wide Clef versus the Narrow Clef after using the Alpha, open an Issue on the melopresto-alpha repository — this is exactly the feedback the Alpha is for.
+
+![Same MeloPresto Staff passage at the same scale, Narrow Crescent Clef above and Wide Crescent Clef below](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/crescent-clef-widths.png)
+
+*The same excerpt from Goudimel, Psalm 3, shown at the same scale. The narrower clef leaves more horizontal room for notation.*
 
 Source: https://melopresto.com/nomenclature/#term-crescent-clef
 
