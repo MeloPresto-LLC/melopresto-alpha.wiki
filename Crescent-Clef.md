@@ -4,9 +4,9 @@ One-line scope: MeloPresto's clef symbol, and its Wide and Narrow variants.
 
 The **Crescent Clef** is the clef symbol of the MeloPresto Staff (MeloPresto's chromatic staff, which labels every line and space with a tonic solfa syllable). MeloPresto's published Nomenclature reference states the clef's one invariant property:
 
-> "Crescent clef: The MeloPresto staff's clef symbol. Its horns always point to Do, in any key, register, scale, or mode."
+> "Crescent clef: The MeloPresto staff's clef symbol. Its horns are always an octave apart (representing the 2:1 ratio), and always point to Do, in any octave, key, scale, or mode."
 
-That is quoted exactly from the published Nomenclature page. The Crescent Clef has two variants, distinguished by how far apart their horns sit; "Wide Crescent Clef" and "Narrow Crescent Clef" are MeloPresto's own naming for these two variants, not names the Nomenclature page itself lists.
+That is quoted exactly from the published Nomenclature page. The Crescent Clef has two variants, distinguished by their horizontal width; "Wide Crescent Clef" is prettier but takes up a lot of horizontal space, whereas the "Narrow Crescent Clef" is uglier but takes up much less horizontal space.
 
 ### Narrow Clef
 
