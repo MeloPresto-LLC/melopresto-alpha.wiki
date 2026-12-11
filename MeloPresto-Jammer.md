@@ -10,6 +10,8 @@ That is quoted exactly from the published Nomenclature page. The README lists lo
 
 A person playing a jammer, including MeloPresto Jammer, is a **jammist**. See The-button-field for the Wicki-Hayden layout MeloPresto Jammer's button-field uses, and MeloPresto-Synth-and-MeloSinger for the sound it plays.
 
+The MeloPresto Jammer app emits real-time data via MIDI 1 (12-edo only), MIDI 1 with MIDI Polyphonic Expression (MPE; enables tuning bends of the sounded notes' fundamentals while retaining their timbres' harmonic structures) and MIDI 2, VST3, and CLAP (as above, and also full note-lattice and tuning info to enable the real-time alignment of the sounding-notes' timbres' partials with those notes' re-tuned fundamentals — full Dynamic Tonality).
+
 Source: https://github.com/MeloPresto-LLC/melopresto-alpha ; https://melopresto.com/nomenclature/
 
 Checked against: the MeloPresto-LLC/melopresto-alpha repository, README.md, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026
