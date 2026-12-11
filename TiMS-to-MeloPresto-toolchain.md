@@ -6,7 +6,7 @@ MeloPresto's Alpha repository ships a command-line path from an ordinary MusicXM
 
 ![A MusicXML file enters the command-line converter; a Melo-MusicXML score and a local analysis report emerge](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/musicxml-conversion-flow.svg)
 
-*Two files come out of the MusicXML conversion. The enriched score and the decision report have different jobs.*
+*Figure 1 (above): Two files come out of the MusicXML conversion. The enriched score and the decision report have different jobs.*
 
 Source: https://github.com/MeloPresto-LLC/melopresto-alpha (repository root; `docs/CONVERT.md`)
 

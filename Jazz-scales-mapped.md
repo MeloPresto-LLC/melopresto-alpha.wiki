@@ -10,7 +10,7 @@ That is quoted exactly from *Jazz Scales Mapped*. A worked example from the pape
 
 ![Nested pentatonic, diatonic and chromatic collections on the button-field](https://www.melopresto.com/papers/theory/figures/fig5_nested_scales.png)
 
-*The diagram shows how several scale collections fit together on the same button-field.*
+*Figure 1 (above): The diagram shows how several scale collections fit together on the same button-field.*
 
 Source: https://melopresto.com/papers/jazz-scales-mapped/#1-result
 

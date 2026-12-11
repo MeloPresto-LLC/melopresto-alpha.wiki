@@ -10,7 +10,7 @@ Changing the mode moves the tonic indicator to a different scale dot — the dot
 
 ![Diatonic staves with the tonic diamond placed on different scale dots](https://www.melopresto.com/papers/theory/figures/fig06_collections.png)
 
-*Compare the two White Notes staves to see how the same scale-dot collection can have a different tonic. These staves use the Wide Crescent Clef.*
+*Figure 1 (above): Compare the two White Notes staves to see how the same scale-dot collection can have a different tonic. These staves use the Wide Crescent Clef.*
 
 Source: https://melopresto.com/nomenclature/
 

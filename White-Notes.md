@@ -10,7 +10,7 @@ In MeloPresto, a Scale is a unique sequence of intervals that add up to an octav
 
 No Apprentice is ever expected to do vector math. This GitHub wiki is for GitHubbers, who tend to be math-savvy, so the vector match is included here for them.
 
-The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Diatonic Scale: Do, Re, Mi, Fa, So, La and Ti. These canonical White Note names are re-used to name:
+The **White Notes** are MeloPresto's name for the canonically Re₀-centered Diatonic Scale: Do, Re, Mi, Fa, So, La and Ti. These canonical White Note names are re-used to name:
 * The modes of the diatonic scale (Do-mode, So-mode, etc);
 * The tertian chords of each diatonic mode (Do5, So7, etc.);
 * The chord-shapes of these tertian chords (for example, So7, the only natural dominant 7th chord of the diatonic scale);
@@ -19,15 +19,19 @@ The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Dia
 * The names of chords borrowed from the Parallel Major (for example, La:Do5, the parallel major triad of La-mode's tonic triad, aka the Picardy Third)
 * The modes in which one should improvise a solo ("Chord-scale theory", which in MeloPresto is "Chord-Mode Theory", as explicitly notated in the chord name).
 
-Translating the same Re0-centered seven-interval cycle three fifths flatward from Re0 gives the **Diatonic Parallel Minor Notes** ({Le, Te, Do, Re, Me, Fa, So}). Translating it three fifths sharpward from Re0 gives the **Diatonic Parallel Major Notes** ({Re, La, Mi, Ti, Fi, Di, Si}). These are not new scales, "altered" interval stacks, tunings, or borrowed keys: all three collections are exactly the same diatonic cycle, placed at three different positions along the same stack of fifths (the lattice axis of major fifths, M5; see The-lattice). A MeloPresto Staff shows which collection is active through its scale dots and its tonic indicator, which marks the current tonic; see Crescent-Clef.
+![White Notes and six darker neighbouring notes in two octaves of the button-field](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/white-notes-button-field.svg)
+
+*Figure 1 (above): The White Notes on the button-field, with the three non-white notes on either side that complete the Thirteen Notes.*
+
+Translating the same Re₀-centered seven-interval cycle three fifths flatward from Re₀ gives the **Diatonic Parallel Minor Notes** ({Le, Te, Do, Re, Me, Fa, So}). Translating it three fifths sharpward from Re₀ gives the **Diatonic Parallel Major Notes** ({Re, La, Mi, Ti, Fi, Di, Si}). These are not new scales, "altered" interval stacks, tunings, or borrowed keys: all three collections are exactly the same diatonic cycle, placed at three different positions along the same stack of fifths (the lattice axis of major fifths, M5; see The-lattice). A MeloPresto Staff shows which collection is active through its scale dots and its tonic indicator, which marks the current tonic; see Crescent-Clef.
 
 ![Scale-dot placements for White Notes, Parallel Minor Notes and Parallel Major Notes](https://www.melopresto.com/papers/theory/figures/fig06_collections.png)
 
-*The scale dots show which collection is active; the tonic indicator shows which note is the tonic. These staves use the Wide Crescent Clef.*
+*Figure 2 (above): The scale dots show which collection is active; the tonic indicator shows which note is the tonic. These staves use the Wide Crescent Clef.*
 
-![Thirteen note names on the stack of fifths with brackets for the White Notes and both Parallel collections](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/stack-of-fifths-collections.svg)
+![Thirteen notes on Re₀'s Stack of Fifths in the button-field, with outlines for the White Notes and the two Parallel collections](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/stack-of-fifths-collections.svg)
 
-*All three collections occupy seven consecutive positions on the same stack of fifths.*
+*Figure 3 (above): All three collections occupy seven consecutive positions on the same stack of fifths.*
 
 Source: https://melopresto.com/nomenclature/
 

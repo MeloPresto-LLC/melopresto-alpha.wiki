@@ -22,7 +22,7 @@ That question is open, and the Alpha is how MeloPresto plans to answer it, by wa
 
 ![Same MeloPresto Staff passage at the same scale, Narrow Crescent Clef above and Wide Crescent Clef below](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/crescent-clef-widths.png)
 
-*The same excerpt from Goudimel, Psalm 3, shown at the same scale. The narrower clef leaves more horizontal room for notation.*
+*Figure 1 (above): The same excerpt from Goudimel, Psalm 3, shown at the same scale. The narrower clef leaves more horizontal room for notation.*
 
 Source: https://melopresto.com/nomenclature/#term-crescent-clef
 

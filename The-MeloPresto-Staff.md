@@ -13,8 +13,8 @@ The **MeloPresto Staff** has a different combination of features than any previo
 * Its note-heads are the same shape as TiMS note-heads for the White Notes, but differently-shaped for non-White Notes: a vertex-up triangle for sharp notes, an edge-up triangle for flat notes, a vertex-up square for double-sharp notes, and an edge-up square for double-flat notes. (Observe that the number of vertices, minus 2, equals the number of sharps or flats.)
 * Its horizontal lines indicate the ratios of Just Intonation, with a different color-and-dot pattern for each p-limit:
 * 2-limit (the solid red line at the tips of the Crescent Clef);
-* 3-limit ([Grok: insert color and dot-dash pattern]); and 
-* 5-limit ([Grok: insert color and dot-dash pattern]); with
+* 3-limit (the dashed violet lines); and
+* 5-limit (the dotted green lines); with
 * 7-limit and 11-limit Blue Ratio lines added only when the tuning is in the range of their respective use.
 
 Likewise:
@@ -31,7 +31,7 @@ The end result is that MeloPresto notates "which buttons to push, when" to sound
 
 ![Narrow Crescent Clef, solfa labels with octave subscripts, scale dots, the tonic indicator and shape-coded noteheads](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/narrow-clef-staff-callouts.png)
 
-*Read the staff from left to right: tonic solfa labels name the rows; the Narrow Crescent Clef points its two horns at Do; scale dots mark collection members; the diamond outline marks the tonic; shapes distinguish the noteheads. The chord symbols appear above the staff.*
+*Figure 1 (above): Read the staff from left to right: tonic solfa labels name the rows; the Narrow Crescent Clef points its two horns at Do; scale dots mark collection members; the diamond outline marks the tonic; shapes distinguish the noteheads. The chord symbols appear above the staff.*
 
 Source: https://melopresto.com/nomenclature/
 

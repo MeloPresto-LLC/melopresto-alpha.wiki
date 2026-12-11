@@ -10,7 +10,7 @@ That is quoted exactly from *MeloPresto Theory*, Figure 4's caption. A **mode** 
 
 ![Seven notes and their five major seconds and two minor seconds on the Diatonic Circle of Seconds](https://www.melopresto.com/papers/theory/figures/circle_of_seconds.svg)
 
-*Read the five major seconds and two minor seconds around the circle. Together they span an octave.*
+*Figure 1 (above): Read the five major seconds and two minor seconds around the circle. Together they span an octave.*
 
 Source: https://melopresto.com/papers/theory/#43-mode-is-the-cycles-rotation ; https://melopresto.com/nomenclature/
 

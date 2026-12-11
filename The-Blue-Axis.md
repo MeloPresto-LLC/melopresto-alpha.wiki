@@ -10,7 +10,7 @@ That passage is adapted from *The Blue Axis*. This differs from bending a note o
 
 ![Blue Axis bend curves for Me, Fi and Te, with bands marking when the phone vibrates](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/blue-axis-bend-and-vibration.png)
 
-*Bend curves and vibration bands from [The Blue Axis paper](https://www.melopresto.com/papers/the-blue-axis/).*
+*Figure 1 (above): Bend curves and vibration bands from [The Blue Axis paper](https://www.melopresto.com/papers/the-blue-axis/).*
 
 Source: https://melopresto.com/papers/the-blue-axis/#1-what-the-blue-notes-are
 

@@ -8,7 +8,7 @@ Reusing the same seven syllables to name modes, and chords, and chord-shapes, an
 
 ![The 35 tonic solfa spellings, arranged by family from double-flat to double-sharp](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/tonic-solfa-spellings.svg)
 
-*Each White Note family has five spellings shown in order from double-flat to double-sharp.*
+*Figure 1 (above): Each White Note family has five spellings shown in order from double-flat to double-sharp.*
 
 Source: https://melopresto.com/papers/coherence/#solfa ; https://melopresto.com/nomenclature/#2-solfa-movable-do
 

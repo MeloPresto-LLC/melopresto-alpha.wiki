@@ -2,15 +2,15 @@
 
 One-line scope: playing a passage in any key without changing fingering.
 
-**Electronic transposition** is a jammer's ability to change which pitch each note-button sounds, instantly, without moving any button; see Fingering-invariance for what this makes possible. MeloPresto's paper on coherence names the specific coherence this feature gives:
+**Electronic transposition** is the means by which a jammist changes MeloPresto's Reference Pitch (associated with Re₀), from which the pitch of every other note-button is calculated. The Reference Pitch is like the pitch played for a choir by the choir-master before a song, to establish the key in which the choir is to sing. MeloPresto's paper on coherence names the specific coherence this feature gives:
 
 > "MeloPresto's use of tonic solfa — across keys — enables the use of electronic transposition, so that the button-field, the tonnetz, and the Staff are all key-independent. That is, MeloPresto is coherent across keys."
 
-That is quoted exactly from *What Makes a Music System Coherent?*. Electronic transposition works because tonic solfa already uses movable Do (see Solfa-names): the syllables Do, Re, Mi, Fa, So, La, Ti name scale degrees, not fixed pitches, so changing key only changes which absolute pitch each syllable currently sounds. A jammer's electronic transposition carries out that pitch reassignment on demand, moving the Reference Pitch (the pitch the lattice origin, Re₀, sounds). As a result, the entire MeloPresto Music System is key-independent, maintaining the same staff notation, tonnetz analysis, chord-names, and button-field fingering across all octaves, keys, and tunings of the syntonic temperament.
+That is quoted exactly from *What Makes a Music System Coherent?*. Electronic transposition works because tonic solfa already uses movable Do (see Solfa-names): the syllables Do, Re, Mi, Fa, So, La, Ti name scale degrees, not fixed pitches, so changing key only changes which absolute pitch each syllable currently sounds. A jammist uses electronic transposition to make that pitch reassignment on demand, by changing the Reference Pitch (the pitch the lattice origin, Re₀, sounds). As a result, the entire MeloPresto Music System is key-independent, maintaining the same staff notation, tonnetz analysis, chord-names, and button-field fingering across all octaves, keys, and tunings of the syntonic temperament.
 
 ![The same four button positions in So7, with Re₀ sounding C4 on the left and F4 on the right](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/same-shape-two-reference-pitches.svg)
 
-*The So7 fingering stays in the same place when the Reference Pitch changes. The pitch names beneath each field show what sounds.*
+*Figure 1 (above): The So7 fingering stays in the same place when the Reference Pitch changes. The pitch names beneath each field show what sounds.*
 
 Source: https://melopresto.com/papers/coherence/#transposition
 

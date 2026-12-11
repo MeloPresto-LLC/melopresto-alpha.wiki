@@ -2,7 +2,7 @@
 
 One-line scope: a definition of Dynamic Tonality in MeloPresto's own words, with a link to further reading.
 
-**Dynamic Tonality** is coordinated, real-time changes to tuning and timbre, with invariant fingering, first presented by [Grok: cite The X System paper, or the Computer Music Journal article if it is dated first], building on tools from [Grok: Cite Sethares' first publication of tuning & timbre, which preceded his book on that topic] that move a timbre's partials as tuning changes.
+**Dynamic Tonality** is coordinated, real-time changes to tuning and timbre, with invariant fingering, first presented by Milne, Sethares & Plamondon (2006), "X_System," Thumtronics Inc., Austin, Texas ([author copy](https://oro.open.ac.uk/21510/1/X_System.pdf)), building on tools from Sethares (1993), "Local consonance and the relationship between timbre and scale," *Journal of the Acoustical Society of America* 94(3), 1218–1228 ([doi](https://doi.org/10.1121/1.408175)) that move a timbre's partials as tuning changes.
 
 For Dynamic Tonality's wider history and its relationship to microtonality generally, see Wikipedia's [Dynamic tonality](https://en.wikipedia.org/wiki/Dynamic_tonality) article.
 

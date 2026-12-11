@@ -10,7 +10,7 @@ That is quoted exactly from *MeloPresto Theory* §3.1. The syntonic temperament 
 
 ![Syntonic temperament maps partials 2, 3 and 5 to the octave, fifth and major third](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/syntonic-partial-mapping.svg)
 
-*The third and fifth partials are reduced to within one octave before their ratios are shown. See [MeloPresto Theory §3.1](https://www.melopresto.com/papers/theory/#31-a-temperament-is-a-mapping-from-the-harmonic-series-to-the-lattice).*
+*Figure 1 (above): The third and fifth partials are reduced to within one octave before their ratios are shown. See [MeloPresto Theory §3.1](https://www.melopresto.com/papers/theory/#31-a-temperament-is-a-mapping-from-the-harmonic-series-to-the-lattice).*
 
 Source: https://melopresto.com/papers/theory/#31-a-temperament-is-a-mapping-from-the-harmonic-series-to-the-lattice
 

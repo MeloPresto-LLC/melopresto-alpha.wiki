@@ -2,6 +2,8 @@
 
 MeloPresto calls the two diatonic sizes of a fourth or fifth **minor** (narrower) and **major** (wider), just as it does for seconds, thirds, sixths and sevenths. TiMS, MeloPresto's name for the conventional Western music system, calls the usual fourth and fifth **perfect** and the other diatonic fourth and fifth **augmented** and **diminished**.
 
+*Table 1 (below): The four diatonic fourths and fifths, in MeloPresto and TiMS.*
+
 | White Note example | MeloPresto (Consistent names) | TiMS (Just names) |
 | --- | --- | --- |
 | Do–Fa | minor fourth (m4) | perfect fourth (P4) |
@@ -21,6 +23,6 @@ For the supporting sources and the textbook debate, see [*When Fourths and Fifth
 
 ![Four White Note intervals and their MeloPresto and TiMS names](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/fourths-and-fifths.svg)
 
-*The diagram repeats the four examples from the table above.*
+*Figure 1 (above): The diagram repeats the four examples from the table above.*
 
 See also: [[The-lattice]], [[Interval-shape-invariance]], [[The-syntonic-temperament]]

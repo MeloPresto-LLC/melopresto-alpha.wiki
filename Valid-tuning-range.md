@@ -10,7 +10,7 @@ That is quoted exactly from *MeloPresto Theory* §3.4. MeloPresto's syntonic tem
 
 ![Syntonic tuning continuum showing equal divisions and fifth widths](https://www.melopresto.com/papers/theory/figures/syntonic-tuning-continuum-edo.svg)
 
-*The syntonic tuning continuum. The markers show where highlighted equal divisions fall along the range.*
+*Figure 1 (above): The syntonic tuning continuum. The markers show where highlighted equal divisions fall along the range.*
 
 Source: https://melopresto.com/papers/theory/#34-the-complete-syntonic-mapping-and-valid-tuning-ranges ; https://melopresto.com/nomenclature/
 

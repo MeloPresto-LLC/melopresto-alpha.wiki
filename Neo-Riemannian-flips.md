@@ -10,7 +10,7 @@ That is quoted exactly from *MeloPresto Theory* §2.3.1. MeloPresto's tonnetz gi
 
 ![Do5 and three neighbours: red P to Do:La5, green L to Mi5, blue R to La5](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/do-triad-flips.svg)
 
-*Start at Do5. P keeps Do and So and changes Mi to Me. L keeps Mi and So and changes Do to Ti. R keeps Do and Mi and changes So to La. Each arrow has the colour of the edge its flip crosses.*
+*Figure 1 (above): Start at Do5. P keeps Do and So and changes Mi to Me. L keeps Mi and So and changes Do to Ti. R keeps Do and Mi and changes So to La. Each arrow has the colour of the edge its flip crosses.*
 
 Source: https://melopresto.com/papers/theory/#23-neo-riemannian-operations-on-the-embedded-tonnetz
 

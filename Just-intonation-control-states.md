@@ -10,7 +10,7 @@ That is quoted exactly from *Just Intonation in MeloPresto*. Because every inter
 
 ![Eight thumb-stick directions for choosing a just-intonation control state](https://www.melopresto.com/papers/just-intonation-in-melopresto/figures/fig04_thumb_stick.png)
 
-*Thumb-stick directions correspond to the eight control states.*
+*Figure 1 (above): Thumb-stick directions correspond to the eight control states.*
 
 Source: https://melopresto.com/papers/just-intonation-in-melopresto/#1-the-goal
 

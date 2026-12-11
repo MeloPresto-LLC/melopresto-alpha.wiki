@@ -10,7 +10,7 @@ That is quoted exactly from *How MeloPresto Smartens-up the Teaching of Scales*.
 
 ![Nested pentatonic, diatonic and chromatic collections on the button-field](https://www.melopresto.com/papers/theory/figures/fig5_nested_scales.png)
 
-*The notes of each highlighted scale are contained within the next wider collection.*
+*Figure 1 (above): The notes of each highlighted scale are contained within the next wider collection.*
 
 Source: https://melopresto.com/papers/how-melopresto-smartens-up-the-teaching-of-scales/#1-the-finding
 

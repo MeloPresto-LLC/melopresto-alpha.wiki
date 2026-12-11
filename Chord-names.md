@@ -12,17 +12,21 @@ That is quoted exactly from *The MeloPresto Chord-Naming System*. Because the se
 
 ![MeloPresto seventh-chord stacks from Do7 through Ti7](https://www.melopresto.com/papers/melopresto-chord-naming/figures/fig07_seventh_stacks.png)
 
-*The seven diatonic seventh-chord stacks with the Wide Crescent Clef.*
+*Figure 1 (above): The seven diatonic seventh-chord stacks with the Wide Crescent Clef.*
 
 ![So7 and the same chord shape applied to Re, with further bass and extension examples](https://www.melopresto.com/papers/melopresto-chord-naming/figures/fig09_transplant_bass_tail.png)
 
-*Read `Re:So7` as the So7 shape applied to Re. Wide Crescent Clef.*
+*Figure 2 (above): Read `Re:So7` as the So7 shape applied to Re. Wide Crescent Clef.*
 
 ![Chord reduction in F showing Do5, Fa:Re7, Te:So9, Le:Fa5 and Te:So5](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/narrow-clef-chord-example.png)
 
-*A modal-interchange example on the Narrow Crescent Clef. In `Te:So9`, Te is the application base and So9 names the shape. The underlying diatonic So-mode is applied to Te.*
+*Figure 3 (above): A modal-interchange example on the Narrow Crescent Clef. In `Te:So9`, Te is the application base and So9 names the shape. The underlying diatonic So-mode is applied to Te.*
+
+Example: Stevie Wonder, “I Was Made to Love Her” (Tamla, 1967), written by Henry Cosby, Lula Mae Hardaway, Sylvia Moy and Stevie Wonder. Analysis after [Michael Miller’s harmonic analysis](https://classicsongoftheday.com/i-was-made-to-love-her-stevie-wonder/) and [Andrew Rogers’s chord chart](https://www.guitartabsexplorer.com/wonder-stevie/i-was-made-to-love-her-chords).
 
 Source: https://melopresto.com/papers/melopresto-chord-naming/#0-the-axiom-la-based-minor ; https://melopresto.com/nomenclature/
+
+Sources for the Stevie Wonder example: [Michael Miller’s harmonic analysis](https://classicsongoftheday.com/i-was-made-to-love-her-stevie-wonder/) and [Andrew Rogers’s chord chart](https://www.guitartabsexplorer.com/wonder-stevie/i-was-made-to-love-her-chords).
 
 Checked against: 639adde76e9f869fa31af3b0e2ce4a069d6584f5bd6b3c99487a90cd6a09f146, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026
 

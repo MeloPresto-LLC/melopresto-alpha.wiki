@@ -14,7 +14,7 @@ The MeloPresto Jammer app emits real-time data via MIDI 1 (12-edo only), MIDI 1 
 
 ![MeloPresto Jammer button-field on a four-inch display](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/jammer-four-inch-field.png)
 
-*A close view of the Jammer’s button-field from [The Blue Axis paper](https://www.melopresto.com/papers/the-blue-axis/).*
+*Figure 1 (above): A close view of the Jammer’s button-field from [The Blue Axis paper](https://www.melopresto.com/papers/the-blue-axis/).*
 
 Source: https://github.com/MeloPresto-LLC/melopresto-alpha ; https://melopresto.com/nomenclature/
 
