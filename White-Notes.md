@@ -2,7 +2,13 @@
 
 One-line scope: the diatonic collection, and its Parallel Minor and Major Notes.
 
-In MeloPresto, a Scale is a unique sequence of intervals that add up to an octave. The Diatonic Scale is, from Do: M2, M2, m2, M2, M2, M2, m2.
+In MeloPresto, a Scale is a unique sequence of intervals that add up to an octave. The Diatonic Scale is, from Do: M2, M2, m2, M2, M2, M2, m2. You can check this geometry on MeloPresto's button-field, but you can also prove it with vectors. The vectors for  M2 = (−1, +2) and m2 = (3, −5); the diatonic scale is a cyclic sequence of five M2s and two m2s; so
+* 5 · M2 = 5 · (−1, +2) = (−5, +10)
+* 2 · m2 = 2 · (3, −5) = (6, −10)
+* (−5 + 6, 10 − 10) = (1, 0) = P8
+* QED
+
+No Apprentice is ever expected to do vector math. This GitHub wiki is for GitHubbers, who tend to be math-savvy, so the vector match is included here for them.
 
 The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Diatonic Scale: Do, Re, Mi, Fa, So, La and Ti. These canonical White Note names are re-used to name:
 * The modes of the diatonic scale (Do-mode, So-mode, etc);
@@ -13,7 +19,7 @@ The **White Notes** are MeloPresto's name for the canonically Re-Symmetrical Dia
 * The names of chords borrowed from the Parallel Major (for example, La:Do5, the parallel major triad of La-mode's tonic triad, aka the Picardy Third)
 * The modes in which one should improvise a solo ("Chord-scale theory", which in MeloPresto is "Chord-Mode Theory", as explicitly notated in the chord name).
 
-Translating the same seven-interval cycle three fifths flatward from Re0 gives the **Diatonic Parallel Minor Notes** ({Le, Te, Do, Re, Me, Fa, So}). Translating it three fifths sharpward from Re0 gives the **Diatonic Parallel Major Notes** ({Re, La, Mi, Ti, Fi, Di, Si}). These are not new scales, "altered" interval stacks, tunings, or borrowed keys: all three collections are exactly the same diatonic cycle, placed at three different positions along the same stack of fifths (the lattice axis of major fifths, M5; see The-lattice). A MeloPresto Staff shows which collection is active through its scale dots and its tonic indicator, which marks the current tonic; see Crescent-Clef.
+Translating the same Re0-centered seven-interval cycle three fifths flatward from Re0 gives the **Diatonic Parallel Minor Notes** ({Le, Te, Do, Re, Me, Fa, So}). Translating it three fifths sharpward from Re0 gives the **Diatonic Parallel Major Notes** ({Re, La, Mi, Ti, Fi, Di, Si}). These are not new scales, "altered" interval stacks, tunings, or borrowed keys: all three collections are exactly the same diatonic cycle, placed at three different positions along the same stack of fifths (the lattice axis of major fifths, M5; see The-lattice). A MeloPresto Staff shows which collection is active through its scale dots and its tonic indicator, which marks the current tonic; see Crescent-Clef.
 
 Source: https://melopresto.com/nomenclature/
 
