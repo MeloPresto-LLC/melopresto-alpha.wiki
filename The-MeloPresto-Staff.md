@@ -17,6 +17,10 @@ The **MeloPresto Staff** has a different combination of features than any previo
 * 5-limit (the dotted green lines); with
 * 7-limit and 11-limit Blue Ratio lines added only when the tuning is in the range of their respective use.
 
+![A MeloPresto Staff with each coloured just-intonation line labelled with its frequency ratio](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/staff-ji-ratio-lines.svg)
+
+*Figure 1 (above): The MeloPresto Staff’s ratio-lines, each labelled with the just-intonation ratio it represents.*
+
 Likewise:
 * Mode changes with a constant Reference Pitch move the tonic indicator (and the pitch indicator, to show the pitch associated with that tonic).
 * "Key changes" that change only the Reference Pitch (not the tonic) change only the pitch-name shown in the tonic's pitch indicator.
@@ -31,7 +35,7 @@ The end result is that MeloPresto notates "which buttons to push, when" to sound
 
 ![Narrow Crescent Clef, solfa labels with octave subscripts, scale dots, the tonic indicator and shape-coded noteheads](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/narrow-clef-staff-callouts.png)
 
-*Figure 1 (above): Read the staff from left to right: tonic solfa labels name the rows; the Narrow Crescent Clef points its two horns at Do; scale dots mark collection members; the diamond outline marks the tonic; shapes distinguish the noteheads. The chord symbols appear above the staff.*
+*Figure 2 (above): Read the staff from left to right: tonic solfa labels name the rows; the Narrow Crescent Clef points its two horns at Do; scale dots mark collection members; the diamond outline marks the tonic; shapes distinguish the noteheads. The chord symbols appear above the staff.*
 
 Source: https://melopresto.com/nomenclature/
 
