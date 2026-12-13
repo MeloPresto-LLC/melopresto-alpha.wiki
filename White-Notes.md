@@ -19,7 +19,7 @@ The **White Notes** are MeloPresto's name for the canonically Re₀-centered Dia
 * The names of chords borrowed from the Parallel Major (for example, La:Do5, the parallel major triad of La-mode's tonic triad, aka the Picardy Third)
 * The modes in which one should improvise a solo ("Chord-scale theory", which in MeloPresto is "Chord-Mode Theory", as explicitly notated in the chord name).
 
-![White Notes and six darker neighbouring notes in two octaves of the button-field](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/white-notes-button-field.svg)
+![White Notes and six darker neighbouring notes in two octaves of the button-field](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/white-notes-button-field.svg?v=20261213)
 
 *Figure 1 (above): The White Notes on the button-field, with the three non-white notes on either side that complete the Thirteen Notes.*
 
@@ -29,7 +29,7 @@ Translating the same Re₀-centered seven-interval cycle three fifths flatward f
 
 *Figure 2 (above): The scale dots show which collection is active; the tonic indicator shows which note is the tonic. These staves use the Wide Crescent Clef.*
 
-![Thirteen notes on Re₀'s Stack of Fifths in the button-field, with outlines for the White Notes and the two Parallel collections](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/stack-of-fifths-collections.svg)
+![Thirteen notes on Re₀'s Stack of Fifths in the button-field, with outlines for the White Notes and the two Parallel collections](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/stack-of-fifths-collections.svg?v=20261213)
 
 *Figure 3 (above): All three collections occupy seven consecutive positions on the same stack of fifths.*
 

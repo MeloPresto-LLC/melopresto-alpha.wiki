@@ -22,11 +22,9 @@ That is quoted exactly from *The MeloPresto Chord-Naming System*. Because the se
 
 *Figure 3 (above): A modal-interchange example on the Narrow Crescent Clef. In `Te:So9`, Te is the application base and So9 names the shape. The underlying diatonic So-mode is applied to Te.*
 
-Example: Stevie Wonder, “I Was Made to Love Her” (Tamla, 1967), written by Henry Cosby, Lula Mae Hardaway, Sylvia Moy and Stevie Wonder. Analysis after [Michael Miller’s harmonic analysis](https://classicsongoftheday.com/i-was-made-to-love-her-stevie-wonder/) and [Andrew Rogers’s chord chart](https://www.guitartabsexplorer.com/wonder-stevie/i-was-made-to-love-her-chords).
+Example: Stevie Wonder, “I Was Made to Love Her” (Tamla, 1967), written by Henry Cosby, Lula Mae Hardaway, Sylvia Moy and Stevie Wonder.
 
-Source: https://melopresto.com/papers/melopresto-chord-naming/#0-the-axiom-la-based-minor ; https://melopresto.com/nomenclature/
-
-Sources for the Stevie Wonder example: [Michael Miller’s harmonic analysis](https://classicsongoftheday.com/i-was-made-to-love-her-stevie-wonder/) and [Andrew Rogers’s chord chart](https://www.guitartabsexplorer.com/wonder-stevie/i-was-made-to-love-her-chords).
+Source: https://melopresto.com/papers/melopresto-chord-naming/#0-the-axiom-la-based-minor ; https://melopresto.com/nomenclature/ ; [song credits, label and year](https://en.wikipedia.org/wiki/I_Was_Made_to_Love_Her_%28song%29) ; [Michael Miller’s harmonic analysis](https://classicsongoftheday.com/i-was-made-to-love-her-stevie-wonder/) and [Andrew Rogers’s chord chart](https://www.guitartabsexplorer.com/wonder-stevie/i-was-made-to-love-her-chords).
 
 Checked against: 639adde76e9f869fa31af3b0e2ce4a069d6584f5bd6b3c99487a90cd6a09f146, 9 Dec 2026; the published Nomenclature page, 9 Dec 2026
 
