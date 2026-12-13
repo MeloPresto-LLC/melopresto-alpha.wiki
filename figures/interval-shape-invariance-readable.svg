@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 515" width="850" height="515" font-family="Helvetica,Arial,sans-serif" role="img">
+<title>Interval-shape invariance on the MeloPresto button-field</title>
+<rect x="0" y="0" width="850" height="515" rx="14" fill="#fbf8f1"/>
+<text x="25" y="33" text-anchor="start" font-size="21" font-weight="700" fill="#372727">One interval shape, wherever it starts</text>
+<rect x="121.00" y="190.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="142" y="205" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Re<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<rect x="121.00" y="61.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="142" y="76.00000000000028" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Re<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+<rect x="171.00" y="125.50" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="192" y="140.50000000000014" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">La<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<rect x="321.00" y="190.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="342" y="205" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Fi<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<line x1="142.00" y1="187.00" x2="142.00" y2="98.00" stroke="#2456c0" stroke-width="3" data-interval="P8"/>
+<polygon points="142.00,93.00 147.00,103.00 137.00,103.00" fill="#2456c0" data-interval="P8"/>
+<text x="113" y="131" fill="#2456c0" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="P8">P8</text>
+<line x1="154.25" y1="189.19" x2="172.39" y2="165.79" stroke="#c62a26" stroke-width="3" data-interval="M5"/>
+<polygon points="175.46,161.84 173.28,172.81 165.38,166.68" fill="#c62a26" data-interval="M5"/>
+<text x="195" y="183" fill="#c62a26" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="M5">M5</text>
+<line x1="166.00" y1="205.00" x2="314.00" y2="205.00" stroke="#825414" stroke-width="3" data-interval="M3"/>
+<polygon points="319.00,205.00 309.00,210.00 309.00,200.00" fill="#825414" data-interval="M3"/>
+<text x="242" y="227" fill="#825414" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="M3">M3</text>
+<text x="93" y="251" text-anchor="start" font-size="16" fill="#372727">Start on Re<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<rect x="525.00" y="190.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="546" y="205" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Do<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<rect x="525.00" y="61.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="546" y="76.00000000000028" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Do<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+<rect x="575.00" y="125.50" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="596" y="140.50000000000014" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">So<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<rect x="725.00" y="190.00" width="42" height="30" rx="6" fill="#eee7dc" stroke="#c7b5a3"/>
+<text x="746" y="205" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="central" fill="#372727">Mi<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<line x1="546.00" y1="187.00" x2="546.00" y2="98.00" stroke="#2456c0" stroke-width="3" data-interval="P8"/>
+<polygon points="546.00,93.00 551.00,103.00 541.00,103.00" fill="#2456c0" data-interval="P8"/>
+<text x="517" y="131" fill="#2456c0" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="P8">P8</text>
+<line x1="558.25" y1="189.19" x2="576.39" y2="165.79" stroke="#c62a26" stroke-width="3" data-interval="M5"/>
+<polygon points="579.46,161.84 577.28,172.81 569.38,166.68" fill="#c62a26" data-interval="M5"/>
+<text x="599" y="183" fill="#c62a26" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="M5">M5</text>
+<line x1="570.00" y1="205.00" x2="718.00" y2="205.00" stroke="#825414" stroke-width="3" data-interval="M3"/>
+<polygon points="723.00,205.00 713.00,210.00 713.00,200.00" fill="#825414" data-interval="M3"/>
+<text x="646" y="227" fill="#825414" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="M3">M3</text>
+<text x="497" y="251" text-anchor="start" font-size="16" fill="#372727">Start on Do<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<line x1="25" x2="825" y1="274" y2="274" stroke="#d3c5b5"/>
+<text x="25" y="306" text-anchor="start" font-size="20" font-weight="700" fill="#372727">Same pitch distance in 12-edo, different intervals</text>
+<line x1="294.93" y1="399.16" x2="597.97" y2="434.70" stroke="#794180" stroke-width="3" data-interval="A3"/>
+<polygon points="602.93,435.28 592.42,439.09 593.58,429.15" fill="#794180" data-interval="A3"/>
+<text x="453" y="404" fill="#794180" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="A3">A3</text>
+<circle cx="610.88" cy="436.22" r="4.5" fill="#794180"/>
+<text x="620.8783854871825" y="427.216647025315" text-anchor="start" font-size="16" font-weight="700" fill="#794180">Fy<tspan baseline-shift="sub" font-size="13">0</tspan> · A3 · 500¢</text>
+<line x1="278.87" y1="390.10" x2="263.34" y2="370.06" stroke="#21823f" stroke-width="3" data-interval="m4"/>
+<polygon points="260.28,366.11 270.35,370.95 262.45,377.07" fill="#21823f" data-interval="m4"/>
+<text x="287" y="360" fill="#21823f" text-anchor="middle" dominant-baseline="central" font-size="16" font-weight="700" data-interval="m4">m4</text>
+<circle cx="255.37" cy="359.78" r="4.5" fill="#21823f"/>
+<text x="242.3746922284379" y="364.783352974685" text-anchor="end" font-size="16" font-weight="700" fill="#21823f">So<tspan baseline-shift="sub" font-size="13">0</tspan> · m4 · 500¢</text>
+<circle cx="285.00" cy="398.00" r="4.5" fill="#372727"/>
+<text x="273" y="411" text-anchor="end" font-size="16" fill="#372727">Re<tspan baseline-shift="sub" font-size="13">0</tspan></text>
+<text x="25" y="486" text-anchor="start" font-size="16" fill="#5c4851">Positions follow the button-field. The diagrams omit unrelated notes.</text>
+</svg>

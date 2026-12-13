@@ -22,7 +22,7 @@ An apprentice learns interval names, **not interval vectors** _per se_. However,
 
 Watch: [One interval, one shape](https://melopresto.com/animatics/player/index.html?animation=2)
 
-![Three intervals keep their button-field directions from two starting notes; A3 and m4 travel in different directions despite both spanning 500 cents in 12-edo](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/interval-shape-invariance.svg?v=20261213)
+![Three intervals keep their button-field directions from two starting notes; A3 and m4 travel in different directions despite both spanning 500 cents in 12-edo](https://raw.githubusercontent.com/wiki/MeloPresto-LLC/melopresto-alpha/figures/interval-shape-invariance-readable.svg)
 
 *Figure 1 (above): At the top, the arrows repeat from two different notes. At the bottom, the augmented third (A3) and minor fourth (m4) have different shapes even though both span 500 cents in 12-edo.*
 
