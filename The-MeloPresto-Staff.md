@@ -25,7 +25,7 @@ Likewise:
 * Mode changes with a constant Reference Pitch move the tonic indicator (and the pitch indicator, to show the pitch associated with that tonic).
 * "Key changes" that change only the Reference Pitch (not the tonic) change only the pitch-name shown in the tonic's pitch indicator.
 * Changing both the key and mode changes both.
-* Scale changes — such as a modulation to the White Notes' Parallel Minor — is shown by changing the stack of scale dots.
+* Scale changes are shown by changing the stack of scale dots; MeloPresto™ Score can display the Parallel Minor scale dots. MeloPresto's design supports a Do-based minor; version 1 implements only La-based minor.
 * The current tuning is indicated by the "M5=XXX¢" tuning indicator above the staff. Apprentices will only see this as "M5=700¢", meaning 12-edo, until near the end of the "what you'll learn as Journeymen" lessons.
 * MeloPresto's chord names are optionally shown above the staff.
 
